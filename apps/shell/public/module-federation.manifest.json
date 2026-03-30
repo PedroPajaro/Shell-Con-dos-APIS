@@ -1,0 +1,4 @@
+{
+  "pokemon": "http://localhost:4201/mf-manifest.json",
+  "weather": "http://localhost:4202/mf-manifest.json"
+}
